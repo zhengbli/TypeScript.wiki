@@ -53,7 +53,6 @@ This can be used to implicitly add a library when auto discovery fails.
 If a library name is put in this array, the corresponding `.d.ts` files wouldn't be used during editing session, even if they were already downloaded in the `typings` folder.
 This can fix the case when auto discovery falsely used wrong typing information for the project.
 
-### Common source of issues
-As `node_modules` normally contains thousands of JavaScript files, a common source of issues we notices is when the files in `node_modules` are implicitly included in the project as source files. 
-This could happen when the `tsconfig.json` or `jsconfig.json` doesn't have a explicit `files` array, and the `node_modules` folder is missing from the top level `exclude` folder list (not the `exclude` library name list in `typingOptions`).
-To avoid the issue, make sure to add the `node_modules` to the `exclude` folder list, or to use a explicit file array.
+### Common issues
+The `node_modules` folder can contain thousands of JavaScript files and when this folder is included in the project as a source folder VS Code can run out of memory. 
+To avoid this, make sure your `tsconfig.json` or `jsconfig.json` has either an explicit `files` array, or the `node_modules` folder in the `exclude` folder list (not the `exclude` library name list within `typingOptions`).
