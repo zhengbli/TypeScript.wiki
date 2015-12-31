@@ -3,9 +3,6 @@
 Salsa is the working title for the effort to add JavaScript support to the TypeScript compiler and language service. The goal is to have the TypeScript language service replace the various existing JavaScript language services across Visual Studio, VS Code, and other editors.
 The Salsa effort is in the early states, and this repo is a starting point to help get started with an initial setup for various types of editing - including writing Node code for the server, and JSX for the browser.
 
-## Getting Salsa ##
-
-
 
 ## Automatic Typing Acquisition
 ### Overview
