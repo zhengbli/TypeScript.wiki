@@ -1,13 +1,7 @@
 # Salsa
 
 Salsa is the code name for the effort to add JavaScript support to the TypeScript compiler and language service. The goal is to have the TypeScript language service replace the existing JavaScript language services across Visual Studio, VS Code, and other editors we support.
-This fork is intended to serve as centralized location for getting started with dogfood bits, feedback and bug reporting, and general documentation.
-
-## Dogfooding In VS Code ##
-
-1. Download and unzip `salsa_vscode_dogfood.zip` from `\\cpvsbuild\Drops\TypeScript\Salsa`
-2. Run the `[unzipped path]\scripts\code` script to open a test instance of VS Code that includes Salsa
-3. Use VS Code as you would
+This fork is intended to serve as centralized location for feedback, bug reporting, and general documentation.
 
 
 ## Automatic Typing Acquisition
