@@ -5,8 +5,8 @@ This fork is intended to serve as centralized location for Salsa getting started
 
 ## Dogfooding In VS Code ##
 
-1. Download and unzip ```salsa_vscode_dogfood.zip``` from ```\\cpvsbuild\Drops\TypeScript\Salsa```
-2. Run the ```[unzipped path]\scripts\code``` script to open a test instance of VS Code that includes Salsa
+1. Download and unzip `salsa_vscode_dogfood.zip` from `\\cpvsbuild\Drops\TypeScript\Salsa`
+2. Run the `[unzipped path]\scripts\code` script to open a test instance of VS Code that includes Salsa
 3. Use VS Code as you would
 
 
@@ -20,23 +20,23 @@ For example, if you have the dependency "jquery" in your `package.json`, the fea
 Note that the feature will also create a `tsd.json` file at your project root path as a registry for acquired typing files, so that next time the downloaded `jquery.d.ts` can be used directly without downloading.
 
 To enable this feature:
-a. Create a `tsconfig.json` or `jsconfig.json` file that defines your project. 
-The schema of `tsconfig.json` and `jsconfig.json` is the same, which can be found [here](https://github.com/Microsoft/typescript/wiki/tsconfig.json).
+Create a `tsconfig.json` or `jsconfig.json` file in your project root.
+NOTE: The schema of `tsconfig.json` and `jsconfig.json` is the same, and can be found [here](https://github.com/Microsoft/typescript/wiki/tsconfig.json).
 If a `tsconfig.json` file is used, make sure to set the `allowJs` compiler option to `true`, otherwise no `.js` files will be included in the project.
 The config file might look like this:
 ```json
-    {
-        "compilerOptions": {
-            "allowJs": true
-        },
-        "exclude": [
-            "typings",
-            "node_modules"
-        ],
-        "typingOptions": {
-            "enableAutoDiscovery": true
-        }
+{
+    "compilerOptions": {
+        "allowJs": true
+    },
+    "exclude": [
+        "typings",
+        "node_modules"
+    ],
+    "typingOptions": {
+        "enableAutoDiscovery": true
     }
+}
 ```
 b. Open a `.js` file in VS Code, and you will see a `typings` folder being created with downloaded `.d.ts` files in it.
 
