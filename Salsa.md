@@ -38,22 +38,22 @@ The config file might look like this:
     }
 }
 ```
-b. Open a `.js` file in VS Code, and you will see a `typings` folder being created with downloaded `.d.ts` files in it.
+Open a `.js` file in VS Code, and you will see a `typings` folder being created with downloaded `.d.ts` files in it.
 
 ### Customize the typing experience
 There are several typing options available to decide what typing files to use:
 - `enableAutoDiscovery`: a boolean value deciding to automatically infer typing information or not. 
-If set to `true`, the language service would look for typing information from the following sources:
-    - `dependencies` property in common config files in project root level. 
-      For example, `package.json` and `bower.json`.
-    - installed node packages in `node_modules` folder, if there is any.
-    - `.d.ts` files came with installed node module.
-    - loose JavaScript files that has the name of common libraries. 
+If set to `true`, the language service will look for typing information from the following sources:
+    - `dependencies` property in common config files in project root level
+      For example, `package.json` and `bower.json`
+    - installed node packages in `node_modules` folder, if there is any
+    - `.d.ts` files came with installed node module
+    - loose JavaScript files that has the name of common libraries
       If the project contains a file named `jquery.js`, the `jquery` typing files will be downloaded.
 
-- `include`: an array of library names whose typing files are needed, regardless of the inferring process.
+- `include`: An array of library names whose typing files are needed, regardless of the inferring process.
 A sample value looks like: `["jquery", "commander"]`.
-This can fix the case when auto discovery fails to discover the typing information needed for the project.
+This can be used to implicitly add a library when auto discovery fails.
 
 - `exclude`: an array of library names that should not be used, regardless of the inferring process.
 If a library name is put in this array, the corresponding `.d.ts` files wouldn't be used during editing session, even if they were already downloaded in the `typings` folder.
