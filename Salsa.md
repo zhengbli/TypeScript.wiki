@@ -35,7 +35,7 @@ The config file might look like this:
 Open a `.js` file in VS Code, and you will see a `typings` folder being created with downloaded `.d.ts` files in it.
 
 ### Customize the typing experience
-There are several typing options available to decide what typing files to use:
+There are several `typingOptions` available to decide what typing files to use:
 - `enableAutoDiscovery`: a boolean value deciding to automatically infer typing information or not. 
 If set to `true`, the language service will look for typing information from the following sources:
     - `dependencies` property in common config files in project root level
